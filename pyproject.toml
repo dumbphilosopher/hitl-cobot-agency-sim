@@ -1,12 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "hitl-cobot-agency-sim"
-version = "0.1.0"
-description = "HITL manufacturing cell simulator comparing low/shared/high worker-agency AI assistance"
+version = "0.2.0"
+description = "Human-in-the-Loop collaborative welding/assembly simulator & statistical evaluation toolkit across worker-agency regimes"
+readme = "README.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.10"
-dependencies = ["simpy>=4.0", "numpy", "pandas", "scipy", "statsmodels", "streamlit", "plotly", "pytest", "matplotlib"]
+dependencies = [
+    "simpy>=4.0",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.11",
+    "statsmodels>=0.14",
+    "streamlit>=1.38",
+    "plotly>=5.18",
+    "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "jupyter>=1.0", "nbconvert>=7.0"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]
+testpaths = ["tests"]
