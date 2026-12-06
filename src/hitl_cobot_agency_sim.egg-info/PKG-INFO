@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: hitl-cobot-agency-sim
+Version: 0.1.0
+Summary: HITL manufacturing cell simulator comparing low/shared/high worker-agency AI assistance
+Requires-Python: >=3.10
+Requires-Dist: simpy>=4.0
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: scipy
+Requires-Dist: statsmodels
+Requires-Dist: streamlit
+Requires-Dist: plotly
+Requires-Dist: pytest
+Requires-Dist: matplotlib

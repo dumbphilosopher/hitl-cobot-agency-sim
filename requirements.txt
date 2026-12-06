@@ -1,0 +1,10 @@
+simpy>=4.0
+numpy
+pandas
+scipy
+statsmodels
+streamlit
+plotly
+matplotlib
+pytest
+jupyter

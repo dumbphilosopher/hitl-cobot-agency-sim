@@ -1,0 +1,12 @@
+[project]
+name = "hitl-cobot-agency-sim"
+version = "0.1.0"
+description = "HITL manufacturing cell simulator comparing low/shared/high worker-agency AI assistance"
+requires-python = ">=3.10"
+dependencies = ["simpy>=4.0", "numpy", "pandas", "scipy", "statsmodels", "streamlit", "plotly", "pytest", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
